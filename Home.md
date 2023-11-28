@@ -1,0 +1,3 @@
+These are extensions to the [HackBU Handbook](https://docs.google.com/document/d/1mVZ8-LzVDXws9I29W3hUNSWeuohOuqkbibhH4ozG7nw/edit), our internal document detailing policies and procedures. We created this repo because some sections, such as those with code blocks or [Mermaid](https://mermaid.js.org/) diagrams. This repo is public just out of convenience for us; everything here is still intended for internal use.
+
+Polished pages are already linked to in the handbook, but you can use the sidebar to navigate all of the extensions.
